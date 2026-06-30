@@ -1,0 +1,10 @@
+{
+  "name": "@reneza/pi-okf",
+  "version": "0.1.0",
+  "description": "Harness-owned reader/author for Pi-agent OKF (Open Knowledge Format) knowledge bundles",
+  "type": "module",
+  "bin": { "pi-okf": "./pi-okf" },
+  "scripts": { "test": "bash test/run.sh" },
+  "files": ["pi-okf", "src/", "vendor/", "README.md"],
+  "license": "MIT"
+}

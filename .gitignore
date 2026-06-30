@@ -1,0 +1,4 @@
+node_modules/
+.pi-gate-cache.json
+*.log
+.DS_Store
